@@ -41,10 +41,10 @@
     }
   },
   "scripts": {
-    "dev": "react-scripts start",
-    "dev-server": "nodemon server.js",
-    "start": "node server.js",
-    "build": "react-scripts build",
+    "dev": "node init && react-scripts start",
+    "dev-server": "node init && nodemon server.js",
+    "start": "node init && node server.js",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "heroku-postbuild": "npm run build",
@@ -73,5 +73,5 @@
   },
   "main": "public/electron.js",
   "homepage": "./",
-  "proxy": "http://localhost:8000"
+  "proxy": "http://codelift-backend.herokuapp.com"
 }
