@@ -12,7 +12,7 @@
     "@fortawesome/fontawesome-svg-core": "^1.2.25",
     "@fortawesome/free-solid-svg-icons": "^5.11.2",
     "@fortawesome/react-fontawesome": "^0.1.7",
-    "axios": "^0.19.0",
+    "axios": "^0.21.1",
     "concurrently": "^5.0.0",
     "electron-is-dev": "^1.1.0",
     "express": "^4.17.1",
@@ -41,10 +41,10 @@
     }
   },
   "scripts": {
-    "dev": "react-scripts start",
-    "dev-server": "nodemon server.js",
-    "start": "node server.js",
-    "build": "react-scripts build",
+    "dev": "node init && react-scripts start",
+    "dev-server": "node init && nodemon server.js",
+    "start": "node init && node server.js",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "heroku-postbuild": "npm run build",
