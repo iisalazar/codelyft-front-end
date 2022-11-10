@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "private": true,
   "devDependencies": {
-    "electron": "^7.1.2",
+    "electron": "^18.3.7",
     "electron-builder": "^21.2.0"
   },
   "dependencies": {
@@ -41,10 +41,10 @@
     }
   },
   "scripts": {
-    "dev": "react-scripts start",
-    "dev-server": "nodemon server.js",
-    "start": "node server.js",
-    "build": "react-scripts build",
+    "dev": "node init && react-scripts start",
+    "dev-server": "node init && nodemon server.js",
+    "start": "node init && node server.js",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "heroku-postbuild": "npm run build",
